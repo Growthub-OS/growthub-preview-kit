@@ -1,0 +1,12 @@
+Growthub preview kit
+Copyright 2026 Growthub
+
+This product includes software developed at Growthub (https://growthub.ai).
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+"Growthub" and the Growthub logo are trademarks of Growthub. The licence does
+not grant permission to use them. See TRADEMARKS.md in the source repository.
+
+This kit runs workerd, which is installed separately from npm and is licensed
+by its authors under the Apache License, Version 2.0.

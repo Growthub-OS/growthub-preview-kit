@@ -1,0 +1,17 @@
+# Growthub preview kit
+
+> Open-source client tool that serves a compiled Site or App on the owner's own computer. Apache-2.0. It is not the Growthub hosted service.
+
+## Terms
+
+- Code licence: Apache-2.0 (`LICENSE`, `NOTICE`). Use, modification and redistribution are permitted under those terms.
+- Not licensed: the Growthub name, logo and product names (`TRADEMARKS.md`). A fork uses its own name.
+- Not licensed and not included: the hosted Growthub service (accounts, Projects, Pages, Knowledge, Characters, Routines, the plugin registry, third-party connections, team features). It is governed by Growthub's terms of service.
+- This repository contains no Growthub server code, prompt, credential or private identifier.
+
+## Files
+
+- `README.md`: what the kit does and how to run it
+- `AGENTS.md`: the same terms, with working rules for coding agents
+- `CONTRIBUTING.md`: Developer Certificate of Origin sign-off
+- `SECURITY.md`: private vulnerability reporting
