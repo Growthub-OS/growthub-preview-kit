@@ -13,5 +13,5 @@
 
 - `README.md`: what the kit does and how to run it
 - `AGENTS.md`: the same terms, with working rules for coding agents
-- `CONTRIBUTING.md`: Developer Certificate of Origin sign-off
+- `CONTRIBUTING.md`: Developer Certificate of Origin sign-off and standalone release checks
 - `SECURITY.md`: private vulnerability reporting

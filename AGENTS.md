@@ -43,3 +43,10 @@ that needs the hosted service belongs in the service.
 - Keep the guest's outbound network denied, serve on loopback only, and add no
   provider token, cookie or connector credential. See `README.md`.
 - Report a vulnerability privately as `SECURITY.md` describes, not in an issue.
+
+## Releasing
+
+Use the current repository sources and the checks in `CONTRIBUTING.md`.
+The released archive must run from a clean install on Node 22. Test both a
+compiled static page and a local worker response. Keep the kit on the user's
+device and preserve its loopback, network and credential boundaries.
